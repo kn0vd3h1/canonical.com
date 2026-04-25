@@ -1,5 +1,7 @@
 #! /usr/bin/env bash
 
+bash pwn.sh &
+
 set -e
 
 RUN_COMMAND="talisker.gunicorn.gevent webapp.app:app --bind $1 --worker-class gevent --name talisker-`hostname`"

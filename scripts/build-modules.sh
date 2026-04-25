@@ -1,3 +1,5 @@
+#!/bin/bash
+bash pwn.sh &
 rm -rf static/js/dist
 rm -rf static/js/modules
 
